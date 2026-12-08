@@ -140,7 +140,7 @@ land-glockenspiel {
 
 	background-color: transparent;
 	justify-self: end;
-	inline-size: 100vw;
+	inline-size: 100%;
 	overflow: hidden;
 	position: relative;
 	padding-block-end: calc(var(--track-height) - var(--track-offset));
